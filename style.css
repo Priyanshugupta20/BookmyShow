@@ -1,0 +1,114 @@
+*{
+    margin: 0px;
+}
+
+.redheader{
+    background-color: rgb(220, 22, 22);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5em;
+}
+
+.right{
+    display: flex;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.right>p{
+    margin: 1rem;
+}
+
+.search{
+    background-color: gray;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+input{ 
+    border-radius: 7px;
+    height: 20px;
+    width: 30vw;
+    max-width: 60%;
+    font-size: 1rem;
+    padding: 0.5rem;
+
+}
+
+.button1{
+    background-color: rgb(220, 22, 22);
+    border-radius: 7px;
+    height: 40px;
+    font-size: 1rem;
+}
+
+.mover h2{
+    background-color: black;
+    color: white;
+}
+
+.button2{
+    background-color: rgb(220, 22, 22);
+    border-radius: 7px;
+    font-size: 1.4rem;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+.mover{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./mover.jpg);
+    padding: 2rem;
+}
+
+.movies{
+    text-align: center;
+    padding: 1rem;
+}
+
+.movies>h2{
+    font-size: 2rem;
+}
+
+.movielist{
+    display: flex;
+    overflow-x: scroll;
+}
+.images{
+    height: 300px;
+}
+
+.card{
+    border: .4rem solid rgb(208, 198, 198);
+    background-color: rgb(208, 198, 198);
+    border-radius: 0.3rem;
+    text-align: center;
+    margin-left: 1rem;
+}
+
+.bot{
+    margin-top: 1.5rem;
+    text-align: center;
+}
+.bot>img{
+    max-width: 80%;
+}
+
+@media (max-width:550px)
+{
+    .redheader{
+        flex-direction: column;
+
+    }
+    .movielist{
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
